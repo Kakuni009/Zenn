@@ -1,5 +1,5 @@
 ---
-title: "" # 記事のタイトル
+title: "# 新PC GPU開発環境構築手順書" # 記事のタイトル
 emoji: "😸" # アイキャッチとして使われる絵文字（1文字だけ）
 type: "tech" # tech: 技術記事 / idea: アイデア記事
 topics: [] # タグ。["markdown", "rust", "aws"]のように指定する
